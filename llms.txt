@@ -1,0 +1,7 @@
+# AI 可讀資料夾
+
+> 公開的文件資料夾。下面列出每個可讀取的檔案。
+
+## 檔案
+
+- [範例文件](https://raw.githubusercontent.com/sylvia630/ai-readable-folder/main/content/example.md): 示範格式，可替換成你的內容
